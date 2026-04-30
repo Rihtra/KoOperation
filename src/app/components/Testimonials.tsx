@@ -121,7 +121,7 @@ export default function Testimonials() {
 
           {/* Text */}
           <blockquote className="text-white text-lg md:text-xl leading-relaxed mb-8 italic">
-            "{t.text}"
+            {t.text}
           </blockquote>
 
           {/* Identity */}
